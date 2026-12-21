@@ -12,6 +12,8 @@ I kept everything small and simple, because a simple solution that works is bett
 - **Program:** a command-line Python script. Plain `input()` works on any lab computer.
 - **Version control:** Git and GitHub, so every change is recorded and reviewable.
 ![Git](screenshots/version-control.png)
+![Pull Request](screenshots/pull-request.png)
+![](screenshots/merged-pull-request.png)
 
 ## 2. Browser evidence: 200 and 404
 
@@ -60,6 +62,7 @@ Formula: time = (total MB × 8) ÷ Mbps, and 1 GB = 1024 MB. My own feature: **n
 | 1 Normal | 3 files (500, 250, 250 MB); 10 GB; 100 Mbps; 2 copies | Total 1000 MB = 0.977 GB. Two copies need 1.953 GB, which fits in 10 GB (8.047 GB left). Time = 1000×8÷100 = 80 s per copy, so 160 s in total. No warning. | Same: 1000.00 MB, 1.953 GB needed, 160 seconds (2m 40s), FITS, 8.047 GB left. |
 | 2 Invalid | 1 file; size `0`, then `-5`, then `abc`, then `100`; 1 GB; 8 Mbps; 1 copy | `0` and `-5` are rejected ("must be greater than zero"), `abc` is rejected ("type a number"), the program asks again and then accepts 100. 100 MB needs 100×8÷8 = 100 s and fits. | Same messages shown; then 100 MB, 100 seconds, FITS. |
 | 3 Low space | 1 file of 1000 MB; 1 GB; 8 Mbps; 1 copy | 0.977 GB fits, but only 0.023 GB (2.3%) is left, so a low-space warning appears. Time = 1000 s. | Fits, 0.023 GB left, WARNING shown, 1000 seconds. |
+
 ![Backup Estimator](screenshots/backup_estimator.png)
 ## 5. Cloud and virtual machine plan
 
