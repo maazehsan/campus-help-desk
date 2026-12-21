@@ -67,7 +67,7 @@ Formula: time = (total MB × 8) ÷ Mbps, and 1 GB = 1024 MB. My own feature: **n
 | Public hosting of the help desk page (if needed later) | **Cloud**: a service such as GitHub Pages or Render | **PaaS** | We upload only the site; the provider manages servers and the operating system. |
 | Linux practice environment | **Virtual machine** (VirtualBox locally, or a cloud VM such as AWS EC2 / Azure VM) | **IaaS** (for a cloud VM) | We get a raw machine and manage the operating system ourselves. A mistake can be undone by deleting the VM, so the real lab is safe. |
 
-**View-only sharing test:** I shared a fictional file (`sample_devices.csv`, fictional data only) with a classmate as **Viewer**, confirmed that the person could open but not edit it, and then removed the access. (Add screenshot or note: `screenshots/share.png`.)
+**View-only sharing test:** I shared a fictional file (`sample_devices.csv`, fictional data only) with a classmate as **Viewer**, confirmed that the person could open but not edit it, and then removed the access. (screenshot `screenshots/share.png` `screenshots/share-remove-access.png`.)
 
 | # | Risk | One way to reduce it |
 |---|------|----------------------|
